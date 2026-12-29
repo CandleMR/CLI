@@ -1,8 +1,6 @@
 Simulated Cloud Monitor CLI
 
 
-Video Demo: https://youtu.be/i_ZCXyKKdbU
-
 
 Description:
 
